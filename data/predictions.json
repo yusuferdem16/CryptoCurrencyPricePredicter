@@ -1840,17 +1840,17 @@
     "mape": 5.462432436071029
   },
   {
-    "timestamp": "2026-12-16T00:50:28.727089",
+    "timestamp": "2026-12-16T15:42:47.064326",
     "ticker": "BTC-USD",
     "model_version": "LSTM_BiDir_v4",
     "predicted_date": "2026-12-16",
-    "predicted_price": 44897.809422443424,
+    "predicted_price": 44860.193084011255,
     "actual_price": null,
     "mae": null,
     "mape": null
   },
   {
-    "timestamp": "2026-12-16T00:50:28.727089",
+    "timestamp": "2026-12-16T15:42:47.064326",
     "ticker": "BTC-USD",
     "model_version": "SARIMAX_v1",
     "predicted_date": "2026-12-16",
