@@ -1925,9 +1925,9 @@
     "model_version": "LSTM_BiDir_v4",
     "predicted_date": "2026-12-20",
     "predicted_price": 47126.89060894099,
-    "actual_price": null,
-    "mae": null,
-    "mape": null
+    "actual_price": 45949.878900501375,
+    "mae": 1177.0117084396115,
+    "mape": 2.561512101018331
   },
   {
     "timestamp": "2026-12-20T10:30:21.837199",
@@ -1935,6 +1935,26 @@
     "model_version": "SARIMAX_v1",
     "predicted_date": "2026-12-20",
     "predicted_price": 47142.608366432156,
+    "actual_price": 45949.878900501375,
+    "mae": 1192.7294659307809,
+    "mape": 2.59571840986455
+  },
+  {
+    "timestamp": "2026-12-21T12:26:15.875878",
+    "ticker": "BTC-USD",
+    "model_version": "LSTM_BiDir_v4",
+    "predicted_date": "2026-12-21",
+    "predicted_price": 45967.85107808704,
+    "actual_price": null,
+    "mae": null,
+    "mape": null
+  },
+  {
+    "timestamp": "2026-12-21T12:26:15.875878",
+    "ticker": "BTC-USD",
+    "model_version": "SARIMAX_v1",
+    "predicted_date": "2026-12-21",
+    "predicted_price": 45986.44183275018,
     "actual_price": null,
     "mae": null,
     "mape": null
